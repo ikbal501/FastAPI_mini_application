@@ -20,4 +20,4 @@ def fc():
 
 @app.get("/sum")
 def sum(a: int, b: int):
-    return a * b
+    return a / b
